@@ -7,7 +7,7 @@ name = "pypi"
 awsebcli = "*"
 gunicorn = "*"
 flask = "*"
-pandas = "*"
+pandas = "<3"
 scikit-learn = "*"
 lightgbm = "*"
 

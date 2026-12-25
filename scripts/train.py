@@ -156,7 +156,7 @@ scaler = StandardScaler()
 
 X_train_num = scaler.fit_transform(X_train_num)
 
-ohe = OneHotEncoder(sparse=False, handle_unknown='ignore')
+ohe = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
 X_train_cat = ohe.fit_transform(df[categorical])
 
 X_train = np.column_stack([X_train_num, X_train_cat])

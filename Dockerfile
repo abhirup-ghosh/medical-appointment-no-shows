@@ -1,5 +1,5 @@
-# Use the Python 3.9-slim as the base image
-FROM python:3.9-slim
+# Use the Python 3.11-slim as the base image
+FROM python:3.11-slim
 
 # Install pipenv library in Docker 
 RUN pip install pipenv
